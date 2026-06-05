@@ -1,0 +1,10 @@
+Data Quality Summary
+
+1. All datasets loaded successfully.
+2. Dataset structures verified using shape, dtypes and head().
+3. No file corruption detected.
+4. AMFI codes validated against NAV history dataset.
+5. Further cleaning and duplicate checks will be performed during Day 2 processing.
+6. AMFI code validation performed.
+7. No missing AMFI codes found.
+8. Dataset ingestion completed successfully.
